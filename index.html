@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reproduce Canales</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .boton {
+            background-color: #4CAF50; /* Color verde */
+            border: none;
+            color: white;
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 4px 2px;
+            cursor: pointer;
+            border-radius: 12px;
+        }
+        video {
+            width: 80%; /* Ancho del reproductor */
+            max-width: 600px; /* Ancho máximo del reproductor */
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Reproduce Canales</h1>
+
+    <button class="boton" onclick="reproducir('https://cdnsk003.panaccess.com/local/Animal_planet/playlist.m3u8')">Canal 1: Animal Planet</button>
+    <button class="boton" onclick="reproducir('https://5ca49f2417d90.streamlock.net/mocenok/livestream/playlist.m3u8')">Canal 2</button>
+    <button class="boton" onclick="reproducir('http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/61099f2b40d0640007fc5aa2/master.m3u8?advertisingId=&appName=web&appVersion=unknown&appStoreUrl=&architecture=&buildVersion=&clientTime=0&deviceDNT=0&deviceId=bff4bb60-6307-11eb-b3fa-019cb96f121b&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&sid=7bb7672d-32f3-4e6a-9ff0-3e2488d68da1&userId=&serverSideAds=true')">Canal 3</button>
+    <button class="boton" onclick="reproducir('https://bloomberg.com/media-manifest/streams/us.m3u8')">Canal 4: Bloomberg</button>
+    <button class="boton" onclick="reproducir('https://videostudioris.sk/hls/tvsen.m3u8')">Canal 5</button>
+    <button class="boton" onclick="reproducir('http://95.105.255.137:1935/tvturiec/tvliptov.stream/playlist.m3u8')">Canal 6</button>
+    <button class="boton" onclick="reproducir('http://lb.streaming.sk/tvruzinov/stream/playlist.m3u8')">Canal 7</button>
+    <button class="boton" onclick="reproducir('http://de.online24.pm/play/9971/CD458EA29E4F12B/video.m3u8')">Canal 8</button>
+    <button class="boton" onclick="reproducir('http://restream-live.realiptv.to:8080/live/33741215/82527298/74690.ts')">Canal 9: ABC 13 KHGI Kearney</button>
+    <button class="boton" onclick="reproducir('http://restream-live.realiptv.to:8080/live/33741215/82527298/629923.ts')">Canal 10</button>
+    <button class="boton" onclick="reproducir('http://restream-live.realiptv.to:8080/live/33741215/82527298/446730.ts')">Canal 11: ABC 5 (KECY-DT2) El Centro</button>
+    <button class="boton" onclick="reproducir('http://restream-live.realiptv.to:8080/live/33741215/82527298/446727.ts')">Canal 12: ABC 3 (KEYT) Santa Barbara</button>
+    <button class="boton" onclick="reproducir('http://restream-live.realiptv.to:8080/live/33741215/82527298/38236.ts')">Canal 13: ABC Columbus WSYX</button>
+    <button class="boton" onclick="reproducir('http://restream-live.realiptv.to:8080/live/33741215/82527298/38236.ts')">Canal 14: ABC Chicago WLS</button>
+    <button class="boton" onclick="reproducir('https://fl1.moveonjoy.com/IL_CHICAGO_ABC/mpegts')">Canal 15: ABC Chicago</button>
+    <button class="boton" onclick="reproducir('https://fl1.moveonjoy.com/NC_RALEIGH_ABC/mpegts')">Canal 16: ABC – WTVD Raleigh</button>
+    <button class="boton" onclick="reproducir('https://fl1.moveonjoy.com/MA_BOSTON_ABC/mpegts')">Canal 17: ABC Boston WCVB</button>
+    <button class="boton" onclick="reproducir('http://restream-live.realiptv.to:8080/live/33741215/82527298/2698.ts')">Canal 18: ABC Austin KVUE</button>
+    <button class="boton" onclick="reproducir('http://restream-live.realiptv.to:8080/live/33741215/82527298/2699.ts')">Canal 19: ABC Atlanta WSB</button>
+    <button class="boton" onclick="reproducir('http://restream-live.realiptv.to:8080/live/33741215/82527298/62431.ts')">Canal 20: ABC 9 (WCPO) Cincinnati</button>
+    <button class="boton" onclick="reproducir('http://restream-live.realiptv.to:8080/live/33741215/82527298/77758.ts')">Canal 21: ABC 7 (WWSB) Sarasota</button>
+    <button class="boton" onclick="reproducir('http://restream-live.realiptv.to:8080/live/33741215/82527298/77763.ts')">Canal 22: ABC 4 WOTV Battle Creek</button>
+    <button class="boton" onclick="reproducir('http://restream-live.realiptv.to:8080/live/33741215/82527298/75350.ts')">Canal 23: ABC 32 WNCF Montgomery</button>
+    <button class="boton" onclick="reproducir('http://restream-live.realiptv.to:8080/live/33741215/82527298/70155.ts')">Canal 24: ABC 15 (WPDE) Florence</button>
+    <button class="boton" onclick="reproducir('http://restream-live.realiptv.to:8080/live/33741215/82527298/61808.ts')">Canal 25: ABC 13 WMBB Panama City</button>
+    <button class="boton" onclick="reproducir('http://restream-live.realiptv.to:8080/live/33741215/82527298/638521.ts')">Canal 26: ABC 12 WCTI Greenville</button>
+    <button class="boton" onclick="reproducir('http://restream-live.realiptv.to:8080/live/33741215/82527298/38282.ts')">Canal 27: ABC2 (WBAY) Green Bay</button>
+    <button class="boton" onclick="reproducir('http://restream-live.realiptv.to:8080/live/33741215/82527298/112251.ts')">Canal 28: ABC 16 (WNEP) Scranton</button>
+    <button class="boton" onclick="reproducir('http://restream-live.realiptv.to:8080/live/33741215/82527298/446730.ts')">Canal 29: ABC 5 (KECY-DT2) El Centro</button>
+
+    <video id="reproductor" controls>
+        <source id="fuente" src="" type="application/x-mpegURL">
+        Tu navegador no soporta el elemento de video.
+    </video>
+
+    <script>
+        function reproducir(url) {
+            var reproductor = document.getElementById('reproductor');
+            var fuente = document.getElementById('fuente');
+            fuente.src = url;
+            reproductor.load(); // Cargar la nueva fuente
+            reproductor.play(); // Reproducir automáticamente
+        }
+    </script>
+
+</body>
+</html>
